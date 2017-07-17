@@ -2,6 +2,7 @@
 
 ## Documentation
 [Ardom::Ardom](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::Ardom)
+[Ardom::connectWifi](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::connectWifi(char*-ssid,-char*-password))
 
 ## Help
 [How to install ESP8266WiFi](https://github.com/ArnyminerZ/Ardom/wiki/How-to-install-ESP8266WiFi)<br/>
