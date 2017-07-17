@@ -2,7 +2,7 @@
 
 ## Documentation
 [Ardom::Ardom](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::Ardom)<br>
-[Ardom::connectWifi](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::connectWifi(char*-ssid,-char*-password))<br>
+[Ardom::connectWifi()](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::connectWifi(char*-ssid,-char*-password))<br>
 [Ardom::begin()](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::begin())<br>
 [Ardom::setup()](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::setup())
 
