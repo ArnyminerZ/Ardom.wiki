@@ -1,0 +1,5 @@
+Welcome to the Ardom wiki!
+
+Here you can find all the info for using the library.
+
+First of all, you will need to install ESP8266WiFi library. You can get info for how install the library from [here]
