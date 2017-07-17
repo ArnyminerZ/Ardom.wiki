@@ -1,7 +1,7 @@
 [First Steps](https://github.com/ArnyminerZ/Ardom/wiki/First-steps)
 
 ## Documentation
-[Ardom::Ardom](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::Ardom)
+[Ardom::Ardom](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::Ardom)<br>
 [Ardom::connectWifi](https://github.com/ArnyminerZ/Ardom/wiki/Ardom::connectWifi(char*-ssid,-char*-password))
 
 ## Help
